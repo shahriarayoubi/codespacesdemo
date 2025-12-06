@@ -1,5 +1,19 @@
+import pandas as pd
+
+
 def main():
-    print("Hello from GitHub Codespaces!")
+    # Load dataset
+    df = pd.read_csv("data/iris.csv")
+
+    # Basic inspection
+    print("First 5 rows:")
+    print(df.head(), end="\n\n")
+
+    print("Dataset info:")
+    print(df.info(), end="\n\n")
+
+    print("Basic statistics:")
+    print(df.describe())
 
 
 if __name__ == "__main__":
