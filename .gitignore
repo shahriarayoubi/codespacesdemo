@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (if you ever create one locally)
+venv/
+.env/
+
+# VS Code settings (local)
+.vscode/
+
+# Mac / OS junk
+.DS_Store
